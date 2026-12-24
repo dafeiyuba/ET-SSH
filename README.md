@@ -3,7 +3,7 @@
 给 Android（arm64）用的 Magisk / KernelSU / APatch 模块：**easytier-sshd 单进程**——EasyTier 无 TUN 组网 + 内置 SSH 服务端，配一个网页控制台。
 不依赖 FRP、不需要在手机上开监听端口；手机上只有一个进程，SSH 直接挂在 EasyTier 虚拟 IP 上，只允许公钥登录。
 
-> 版本：模块 `v2.0.0`；easytier-sshd 来自 [backrise/EasyTier](https://github.com/backrise/EasyTier) 的 `feature/sshd` 分支（commit `4af9868`，EasyTier `2.7.0`），由 GitHub Actions 从源码交叉编译。
+> 版本：模块 `v2.0.0`；easytier-sshd 来自 [backrise/EasyTier](https://github.com/backrise/EasyTier) 的 `feature/sshd` 分支（commit `4af9868`，EasyTier `2.7.0`），由 GitHub Actions 从源码交叉编译。源码镜像放在本组织的 [dafeiyuba/EasyTier](https://github.com/dafeiyuba/EasyTier) `feature/sshd` 分支。
 > 状态：代码、脚本和 WebUI 已做静态检查与控制器逻辑测试，**还没有在真机上刷入/开机实测**。首次使用请按文末自检步骤走一遍。
 > 仓库只放源码；预编译的 arm64 二进制和可刷入的 zip 以 Release 附件发布。
 
@@ -183,6 +183,6 @@ tail -n 50 /data/adb/etssh/log/easytier-sshd.log
 
 ## 第三方与许可
 
-- [backrise/EasyTier](https://github.com/backrise/EasyTier) `feature/sshd`（commit `4af9868cb2a00643bf505cf1637c28b08ff768fa`，version 2.7.0），LGPL-3.0；`easytier-sshd` 由本仓库 CI 从源码交叉编译，未修改。许可全文在 `module/licenses/EasyTier-LGPL-3.0.txt`。
+- [backrise/EasyTier](https://github.com/backrise/EasyTier) `feature/sshd`（commit `4af9868cb2a00643bf505cf1637c28b08ff768fa`，version 2.7.0），LGPL-3.0；`easytier-sshd` 由本仓库 CI 从源码交叉编译，未修改。同一份改动的源码镜像在 [dafeiyuba/EasyTier](https://github.com/dafeiyuba/EasyTier) `feature/sshd`（`b7851c4`，rebase 到上游新 main）。许可全文在 `module/licenses/EasyTier-LGPL-3.0.txt`。
 - [Dropbear](https://github.com/mkj/dropbear) 已移除（v1.0.0 及之前用过）。
 - 模块脚本、WebUI 与文档由阿岚为离别编写，MIT License（见 `LICENSE`）。
