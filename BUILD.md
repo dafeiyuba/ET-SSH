@@ -10,6 +10,8 @@
 
 `easytier-sshd` 不在 EasyTier 官方主干里，只存在于 `backrise/EasyTier` 的 `feature/sshd` 分支；工作流固定到上面这个 commit，保证可重复构建。最终哈希见构建产物 `SHA256SUMS`。
 
+源码镜像：[dafeiyuba/EasyTier](https://github.com/dafeiyuba/EasyTier) 的 `feature/sshd` 分支（`b7851c4`，rebase 到上游新 main），完整仓库。CI 构建仍固定用 backrise 的 `4af9868`。
+
 ## 2. GitHub Actions 自动构建
 
 `.github/workflows/release.yml`：
